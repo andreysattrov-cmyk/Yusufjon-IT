@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Юсуфчон Сатторов — Fullstack Developer</title>
+<meta name="description" content="Портфолио Юсуфчона Сатторова — fullstack-разработчика. Проекты, навыки и контакты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- фоновая сетка + шум -->
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- индикатор прогресса скролла -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- кастомный курсор (только десктоп) -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ===== ШАПКА ===== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mono">ЮС</span>
+      <span class="logo-name">Юсуфчон Сатторов</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">обо мне</a>
+      <a href="#skills">навыки</a>
+      <a href="#projects">проекты</a>
+      <a href="#process">процесс</a>
+      <a href="#reviews">отзывы</a>
+      <a href="#faq">вопросы</a>
+    </nav>
+    <a href="#contact" class="btn btn-small magnetic">
+      <span class="status-dot"></span> на связи
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== ХИРО ===== -->
+  <section class="hero reveal">
+    <div class="blob blob-a" aria-hidden="true"></div>
+    <div class="blob blob-b" aria-hidden="true"></div>
+
+    <div class="hero-text">
+      <p class="eyebrow">// добро пожаловать в мой профиль</p>
+      <h1 class="hero-title">
+        Собираю digital-продукты <span class="grad-text">с нуля</span> — от идеи до кода в проде.
+      </h1>
+      <p class="hero-sub">
+        Frontend и backend в одних руках: интерфейсы, API, базы данных.
+        Учусь на реальных задачах и довожу проект до результата, а не до «почти готово».
+      </p>
+
+      <div class="window code-window">
+        <div class="window-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="window-title">profile.js</span>
+        </div>
+        <div class="window-body code-body">
+<pre><span class="ln">1</span><span class="kw">const</span> <span class="var">developer</span> = {
+<span class="ln">2</span>  <span class="key">name</span>: <span class="str">"Юсуфчон Сатторов"</span>,
+<span class="ln">3</span>  <span class="key">age</span>: <span class="num">16</span>,
+<span class="ln">4</span>  <span class="key">role</span>: <span class="str">"Fullstack Developer"</span>,
+<span class="ln">5</span>  <span class="key">experience</span>: <span class="str">"1+ год"</span>,
+<span class="ln">6</span>  <span class="key">status</span>: <span class="str">"<span class="typed"></span><span class="cursor">|</span>"</span>,
+<span class="ln">7</span>};</pre>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary magnetic">Обсудить проект →</a>
+        <a href="#projects" class="btn btn-ghost magnetic">Смотреть проекты</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="avatar-ring">
+        <div class="avatar-photo">
+          <!-- Положи файл фото рядом с index.html и укажи его имя ниже (например photo.jpg) -->
+          <img src="photo.jpg" alt="Юсуфчон Сатторов"
+               style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <span class="avatar-fallback" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;">ЮС</span>
+        </div>
+      </div>
+      <span class="chip chip-1 float-1">Fullstack</span>
+      <span class="chip chip-2 float-2">16 лет</span>
+      <span class="chip chip-3 float-3">1+ год в коде</span>
+    </div>
+
+    <a href="#stats" class="scroll-cue" aria-label="Пролистать вниз">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== СТАТИСТИКА ===== -->
+  <section id="stats" class="stats reveal">
+    <div class="stat">
+      <p class="stat-num"><span class="counter" data-target="1" data-suffix="+">0</span></p>
+      <p class="stat-label">год в разработке</p>
+    </div>
+    <div class="stat">
+      <p class="stat-num"><span class="counter" data-target="7" data-suffix="+">0</span></p>
+      <p class="stat-label">завершённых проектов</p>
+    </div>
+    <div class="stat">
+      <p class="stat-num"><span class="counter" data-target="12" data-suffix="+">0</span></p>
+      <p class="stat-label">технологий в стеке</p>
+    </div>
+    <div class="stat">
+      <p class="stat-num"><span class="counter" data-target="100" data-suffix="%">0</span></p>
+      <p class="stat-label">включённости в задачу</p>
+    </div>
+  </section>
+
+  <!-- ===== БЕГУЩАЯ СТРОКА ===== -->
+  <section class="marquee-wrap reveal" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>JavaScript</span><span>•</span><span>TypeScript</span><span>•</span>
+        <span>React</span><span>•</span><span>Node.js</span><span>•</span>
+        <span>Express</span><span>•</span><span>MongoDB</span><span>•</span>
+        <span>PostgreSQL</span><span>•</span><span>Git</span><span>•</span>
+        <span>Tailwind CSS</span><span>•</span><span>REST API</span><span>•</span>
+        <span>JavaScript</span><span>•</span><span>TypeScript</span><span>•</span>
+        <span>React</span><span>•</span><span>Node.js</span><span>•</span>
+        <span>Express</span><span>•</span><span>MongoDB</span><span>•</span>
+        <span>PostgreSQL</span><span>•</span><span>Git</span><span>•</span>
+        <span>Tailwind CSS</span><span>•</span><span>REST API</span><span>•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОБО МНЕ ===== -->
+  <section id="about" class="section reveal">
+    <p class="section-label">01 · знакомство</p>
+    <div class="window">
+      <div class="window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="window-title">about.js</span>
+      </div>
+      <div class="window-body about-grid">
+        <div>
+          <p class="comment">/* обо мне */</p>
+          <p class="prose">
+            Привет! Меня зовут Юсуфчон, мне 16 лет, и я fullstack-разработчик.
+            Пишу код чуть больше года — но за это время прошёл путь от простых
+            вёрстанных страниц до полноценных веб-приложений с бэкендом,
+            авторизацией и базой данных.
+          </p>
+          <p class="prose">
+            Мне нравится не просто писать код, а понимать, зачем он нужен:
+            разбираться в задаче, предлагать решения и доводить проект до
+            рабочего результата. Учусь быстро, не боюсь незнакомых технологий
+            и спокойно читаю чужой код, чтобы разобраться в нём с нуля.
+          </p>
+          <p class="prose">
+            Сейчас ищу проекты и стажировки, где можно расти дальше —
+            и приносить реальную пользу уже сегодня.
+          </p>
+        </div>
+        <div class="now-card">
+          <p class="now-label"><span class="live-dot"></span> сейчас изучаю</p>
+          <ul class="now-list">
+            <li>TypeScript в связке с React</li>
+            <li>Архитектуру REST API</li>
+            <li>Основы Docker</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== НАВЫКИ ===== -->
+  <section id="skills" class="section reveal">
+    <p class="section-label">02 · стек</p>
+    <div class="window">
+      <div class="window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="window-title">skills.js</span>
+      </div>
+      <div class="window-body">
+        <p class="comment">/* с чем я работаю и насколько уверенно */</p>
+        <div class="skills-cols">
+
+          <div class="skill-col">
+            <p class="skill-col-title"><span class="kw">const</span> <span class="var">frontend</span> =</p>
+            <div class="skill-row"><span>HTML / CSS</span><div class="skill-bar" style="--pct:95%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>JavaScript</span><div class="skill-bar" style="--pct:88%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>React</span><div class="skill-bar" style="--pct:78%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>Tailwind CSS</span><div class="skill-bar" style="--pct:82%"><div class="skill-bar-fill"></div></div></div>
+          </div>
+
+          <div class="skill-col">
+            <p class="skill-col-title"><span class="kw">const</span> <span class="var">backend</span> =</p>
+            <div class="skill-row"><span>Node.js / Express</span><div class="skill-bar" style="--pct:80%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>MongoDB</span><div class="skill-bar" style="--pct:75%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>REST API</span><div class="skill-bar" style="--pct:83%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>PostgreSQL</span><div class="skill-bar" style="--pct:60%"><div class="skill-bar-fill"></div></div></div>
+          </div>
+
+          <div class="skill-col">
+            <p class="skill-col-title"><span class="kw">const</span> <span class="var">tools</span> =</p>
+            <div class="skill-row"><span>Git / GitHub</span><div class="skill-bar" style="--pct:85%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>Figma</span><div class="skill-bar" style="--pct:65%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>TypeScript</span><div class="skill-bar" style="--pct:55%"><div class="skill-bar-fill"></div></div></div>
+            <div class="skill-row"><span>Docker</span><div class="skill-bar" style="--pct:35%"><div class="skill-bar-fill"></div></div></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПРОЕКТЫ ===== -->
+  <section id="projects" class="section reveal">
+    <p class="section-label">03 · проекты</p>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-tag">Fullstack</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3 class="project-title">TaskFlow</h3>
+        <p class="project-desc">Трекер задач с досками в стиле Kanban, авторизацией и синхронизацией в реальном времени.</p>
+        <div class="project-stack">
+          <span>React</span><span>Node.js</span><span>MongoDB</span>
+        </div>
+        <a href="#" class="project-link">Открыть проект →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-tag">Frontend</span>
+          <span class="project-year">2025</span>
+        </div>
+        <h3 class="project-title">Nimbus Shop</h3>
+        <p class="project-desc">Витрина интернет-магазина с фильтрами, корзиной и адаптивной вёрсткой под все экраны.</p>
+        <div class="project-stack">
+          <span>React</span><span>Tailwind CSS</span>
+        </div>
+        <a href="#" class="project-link">Открыть проект →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-tag">API</span>
+          <span class="project-year">2025</span>
+        </div>
+        <h3 class="project-title">QuizBackend</h3>
+        <p class="project-desc">REST API для приложения-викторины: аутентификация, рейтинги и подсчёт результатов.</p>
+        <div class="project-stack">
+          <span>Express</span><span>PostgreSQL</span>
+        </div>
+        <a href="#" class="project-link">Открыть проект →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-tag">Landing</span>
+          <span class="project-year">2025</span>
+        </div>
+        <h3 class="project-title">Studio Page</h3>
+        <p class="project-desc">Одностраничный сайт-визитка для локального бизнеса с формой заявки и анимациями.</p>
+        <div class="project-stack">
+          <span>HTML</span><span>CSS</span><span>JS</span>
+        </div>
+        <a href="#" class="project-link">Открыть проект →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== ПРОЦЕСС ===== -->
+  <section id="process" class="section reveal">
+    <p class="section-label">04 · как я работаю</p>
+    <div class="window">
+      <div class="window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="window-title">process.js</span>
+      </div>
+      <div class="window-body">
+        <div class="timeline">
+          <div class="timeline-step">
+            <span class="timeline-ln">01</span>
+            <div>
+              <h4>Бриф и цель</h4>
+              <p>Разбираюсь в задаче: что должен делать продукт и для кого он.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-ln">02</span>
+            <div>
+              <h4>Прототип и структура</h4>
+              <p>Собираю каркас интерфейса и логику данных ещё до финального дизайна.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-ln">03</span>
+            <div>
+              <h4>Разработка</h4>
+              <p>Пишу frontend и backend, тестирую по ходу, а не в самом конце.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="timeline-ln">04</span>
+            <div>
+              <h4>Правки и релиз</h4>
+              <p>Собираю обратную связь, дорабатываю детали и выпускаю финальную версию.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОТЗЫВЫ ===== -->
+  <section id="reviews" class="section reveal">
+    <p class="section-label">05 · отзывы</p>
+    <div class="window">
+      <div class="window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="window-title">reviews.js</span>
+      </div>
+      <div class="window-body">
+        <p class="comment">/* что говорят люди, с которыми я работал — пример, замени на настоящие отзывы */</p>
+        <div class="reviews-track">
+
+          <div class="review-card">
+            <p class="review-stars">★★★★★</p>
+            <p class="review-text">«Сделал лендинг быстрее, чем я ожидал. Задавал уточняющие вопросы и сам предлагал идеи по улучшению.»</p>
+            <p class="review-author">Даниёр Т. <span>· заказчик лендинга</span></p>
+          </div>
+
+          <div class="review-card">
+            <p class="review-stars">★★★★★</p>
+            <p class="review-text">«Для 16 лет — очень уверенный уровень. Разобрался в чужом коде и поправил баги, которые до этого никто не мог найти.»</p>
+            <p class="review-author">Мадина Р. <span>· руководитель стартапа</span></p>
+          </div>
+
+          <div class="review-card">
+            <p class="review-stars">★★★★☆</p>
+            <p class="review-text">«Работали вместе на хакатоне. Быстро учится, спокойно реагирует на дедлайны и доводит задачу до конца.»</p>
+            <p class="review-author">Умар С. <span>· напарник по хакатону</span></p>
+          </div>
+
+          <div class="review-card">
+            <p class="review-stars">★★★★★</p>
+            <p class="review-text">«Взял на себя бэкенд, о котором никто не хотел думать, и сдал его раньше срока. Приятно удивил.»</p>
+            <p class="review-author">Фаррух Н. <span>· тимлид проекта</span></p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="section reveal">
+    <p class="section-label">06 · частые вопросы</p>
+    <div class="faq-list">
+
+      <details class="faq-item">
+        <summary>Тебе правда только 16 лет?</summary>
+        <p>Да. Начал изучать разработку самостоятельно и продолжаю расти с каждым проектом — возраст не мешает делать рабочий продукт.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Берёшься за небольшие проекты?</summary>
+        <p>Да, лендинги, небольшие веб-приложения и доработки существующих сайтов — то, что нужно.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Работаешь один или в команде?</summary>
+        <p>И так, и так. Комфортно работать самостоятельно от начала до конца, но легко включаюсь и в командный процесс.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Как быстро отвечаешь?</summary>
+        <p>Обычно в течение дня — лучше всего писать в Telegram, там я на связи чаще всего.</p>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- ===== КОНТАКТЫ ===== -->
+  <section id="contact" class="section reveal cta-section">
+    <div class="cta-inner">
+      <p class="section-label center">07 · на связи</p>
+      <h2 class="cta-title">Есть идея проекта? <span class="grad-text">Обсудим её.</span></h2>
+      <p class="cta-sub">Отвечаю быстро и открыт к небольшим и средним проектам.</p>
+
+      <div class="contact-links">
+        <button class="btn btn-primary magnetic" id="copyEmailBtn" type="button">
+          ✉ yurs6300@email.com
+          <span class="copy-tip" id="copyTip">скопировано!</span>
+        </button>
+        <a href="https://t.me/Satoorov" class="btn btn-ghost magnetic" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://t.me/yusufjonit" class="btn btn-ghost magnetic" target="_blank" rel="noopener">Telegram Kanal</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="#top" class="footer-logo">ЮС</a>
+  <p>Юсуфчон Сатторов · Fullstack Developer · 2026</p>
+  <a href="#top" class="back-top">наверх ↑</a>
+</footer>
+
+<script>
+  /* ---------- Печатающийся текст в статусе ---------- */
+  const words = ["открыт к работе", "учусь каждый день", "люблю чистый код"];
+  const typedEl = document.querySelector(".typed");
+  let wIndex = 0, cIndex = 0, deleting = false;
+  function typeLoop() {
+    const current = words[wIndex];
+    if (!deleting) {
+      typedEl.textContent = current.slice(0, ++cIndex);
+      if (cIndex === current.length) { deleting = true; setTimeout(typeLoop, 1400); return; }
+    } else {
+      typedEl.textContent = current.slice(0, --cIndex);
+      if (cIndex === 0) { deleting = false; wIndex = (wIndex + 1) % words.length; }
+    }
+    setTimeout(typeLoop, deleting ? 45 : 90);
+  }
+  typeLoop();
+
+  /* ---------- Появление секций при скролле ---------- */
+  const revealEls = document.querySelectorAll(".reveal");
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  /* ---------- Счётчики статистики ---------- */
+  const counters = document.querySelectorAll(".counter");
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || "";
+      const duration = 1200;
+      const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const value = Math.floor(progress * target);
+        el.textContent = value + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      counterIO.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(el => counterIO.observe(el));
+
+  /* ---------- Индикатор прогресса скролла ---------- */
+  const progressBar = document.getElementById("scrollProgress");
+  function updateProgress() {
+    const scrollTop = window.scrollY;
+    const height = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = height > 0 ? (scrollTop / height) * 100 : 0;
+    progressBar.style.width = pct + "%";
+  }
+  document.addEventListener("scroll", updateProgress, { passive: true });
+  updateProgress();
+
+  /* ---------- Кастомный курсор (только при наличии hover) ---------- */
+  const supportsHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const dot = document.getElementById("cursorDot");
+  const ring = document.getElementById("cursorRing");
+  if (supportsHover && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.body.classList.add("has-custom-cursor");
+    let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+    document.addEventListener("mousemove", (e) => {
+      mouseX = e.clientX; mouseY = e.clientY;
+      dot.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
+    });
+    function animateRing() {
+      ringX += (mouseX - ringX) * 0.15;
+      ringY += (mouseY - ringY) * 0.15;
+      ring.style.transform = `translate(${ringX}px, ${ringY}px)`;
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+    document.querySelectorAll("a, button, .tag, .project-card, details").forEach(el => {
+      el.addEventListener("mouseenter", () => ring.classList.add("ring-hover"));
+      el.addEventListener("mouseleave", () => ring.classList.remove("ring-hover"));
+    });
+  } else {
+    dot.style.display = "none";
+    ring.style.display = "none";
+  }
+
+  /* ---------- Магнитные кнопки ---------- */
+  if (supportsHover) {
+    document.querySelectorAll(".magnetic").forEach(btn => {
+      btn.addEventListener("mousemove", (e) => {
+        const rect = btn.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        btn.style.transform = `translate(${x * 0.18}px, ${y * 0.35}px)`;
+      });
+      btn.addEventListener("mouseleave", () => { btn.style.transform = ""; });
+    });
+  }
+
+  /* ---------- Копирование email ---------- */
+  const copyBtn = document.getElementById("copyEmailBtn");
+  const copyTip = document.getElementById("copyTip");
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("your@email.com");
+    } catch (e) { /* тихо игнорируем, если буфер обмена недоступен */ }
+    copyTip.classList.add("show");
+    setTimeout(() => copyTip.classList.remove("show"), 1400);
+  });
+</script>
+
+</body>
+</html>
